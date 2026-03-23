@@ -1,17 +1,16 @@
-# pr-sentation-bilan-6-mois-classes-pilotes
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Séance bilan 6 mois classes pilotes 211-212</title>
+  <title>Séance bilan 6 mois classes pilotes BYOD</title>
 
   <style>
     :root {
       --bg-main: #0f172a;
       --bg-secondary: #111827;
-      --card: rgba(30, 41, 59, 0.88);
-      --card-hover: rgba(51, 65, 85, 0.95);
+      --card: rgba(30, 41, 59, 0.92);
+      --card-hover: rgba(51, 65, 85, 0.96);
       --border: rgba(148, 163, 184, 0.18);
       --text: #f8fafc;
       --muted: #cbd5e1;
@@ -25,17 +24,13 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
       margin: 0;
       font-family: "Segoe UI", Arial, Helvetica, sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top left, rgba(56, 189, 248, 0.12), transparent 30%),
-        radial-gradient(circle at bottom right, rgba(34, 197, 94, 0.10), transparent 28%),
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.10), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(34, 197, 94, 0.08), transparent 28%),
         linear-gradient(135deg, var(--bg-main), var(--bg-secondary));
       min-height: 100vh;
       padding: 40px 18px;
@@ -181,15 +176,29 @@
       color: var(--muted);
       line-height: 1.75;
       font-size: 0.99rem;
+      background: transparent;
     }
 
     .accordion-content ul {
-      margin: 10px 0 0 18px;
-      padding: 0;
+      margin: 10px 0 0 0;
+      padding-left: 22px;
+      list-style-type: disc;
     }
 
     .accordion-content li {
       margin-bottom: 10px;
+      background: transparent;
+      padding: 0;
+      border: none;
+      box-shadow: none;
+    }
+
+    .accordion-content p {
+      margin: 10px 0 0 0;
+      background: transparent;
+      padding: 0;
+      border: none;
+      box-shadow: none;
     }
 
     .highlight {
@@ -199,7 +208,7 @@
 
     .padlet-link {
       display: inline-block;
-      margin-top: 8px;
+      margin-top: 12px;
       padding: 10px 14px;
       border-radius: 12px;
       background: rgba(56, 189, 248, 0.12);
@@ -261,7 +270,7 @@
 
     <section class="hero">
       <div class="badge">Présentation · classes pilotes</div>
-      <h1>Séance bilan 6 mois classes pilotes 211-212</h1>
+      <h1>Séance bilan 6 mois classes pilotes BYOD</h1>
       <p class="intro">
         Cette page permet de structurer les échanges autour du bilan intermédiaire.
         Cliquer sur chaque point de l’ordre du jour pour afficher ou refermer les informations correspondantes.
@@ -302,7 +311,6 @@
           <div class="accordion-content-inner">
             <ul>
               <li><span class="highlight">Connexion aux nouveaux réseaux :</span> hotspot et BYOD.</li>
-              <li>Facilité d’accès, problèmes rencontrés, stabilité du réseau.</li>
             </ul>
           </div>
         </div>
@@ -320,7 +328,7 @@
           <div class="accordion-content-inner">
             <ul>
               <li><span class="highlight">Difficultés rencontrées :</span> matériel, accès, compatibilité, autonomie.</li>
-              <li><span class="highlight">Réseau BYOD :</span> tous les élèves sont-ils connectés ?</li>
+              <li><span class="highlight">Réseau BYOD :</span> sont-ils tous sur le réseau BYOD ?</li>
             </ul>
           </div>
         </div>
@@ -336,9 +344,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p>
-              Partage d’expériences, retours de terrain et exemples de pratiques.
-            </p>
+            <p>Partage d’expériences, retours de terrain et exemples de pratiques.</p>
             <a
               class="padlet-link"
               href="https://padlet.com/yannisbabey/classes-pilotes-211-212-r2w895eep6w4rddj"
@@ -361,10 +367,7 @@
         </button>
         <div class="accordion-content">
           <div class="accordion-content-inner">
-            <p>
-              Espace ouvert pour les remarques complémentaires, besoins particuliers,
-              ajustements ou pistes pour la suite.
-            </p>
+            <p>Espace ouvert pour les remarques complémentaires, besoins particuliers, ajustements ou pistes pour la suite.</p>
           </div>
         </div>
       </div>
