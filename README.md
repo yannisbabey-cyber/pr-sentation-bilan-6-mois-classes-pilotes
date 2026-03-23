@@ -104,6 +104,13 @@
       color: #cbd5e1;
     }
 
+    .section-label {
+      color: #93c5fd;
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+
     a {
       color: #38bdf8;
       text-decoration: none;
@@ -191,7 +198,29 @@
 
     <div class="accordion-item">
       <button class="accordion-header">
-        <span>4. Expériences séquences numériques</span>
+        <span>4. Préparation séquences numériques</span>
+        <span class="icon">+</span>
+      </button>
+      <div class="accordion-content">
+        <div class="accordion-content-inner">
+          <p class="section-label">Règles d'or de l'enseignement avec le numérique - poser le cadre</p>
+          <ul>
+            <li>Utiliser les outils numériques uniquement s'il y a une plus-value</li>
+            <li>Avoir un plan B</li>
+            <li>Gestion des écrans (téléphones portables)</li>
+            <li>Toujours commencer une leçon avec les écrans fermés</li>
+            <li>Préparer sa session en amont : objectifs déterminés et présentés aux élèves</li>
+            <li>Tester sa session : éviter les couacs (pas les bugs informatiques)</li>
+            <li>Limiter le temps (cadre temporel) : on doit savoir quand ça commence et quand ça finit</li>
+            <li>Faire un retour : timing, plus-value, objectifs atteints, points forts, points faibles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">
+        <span>5. Expériences séquences numériques</span>
         <span class="icon">+</span>
       </button>
       <div class="accordion-content">
@@ -208,7 +237,7 @@
 
     <div class="accordion-item">
       <button class="accordion-header">
-        <span>5. Divers</span>
+        <span>6. Divers</span>
         <span class="icon">+</span>
       </button>
       <div class="accordion-content">
